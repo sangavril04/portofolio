@@ -4,7 +4,7 @@
 
 Portofolio lengkap dan dwibahasa (ID/EN) berada di **[sangavril.web.id](https://sangavril.web.id/)**. Repositori ini adalah mirror singkat yang menaut ke situs utama.
 
-Halaman mirror: @url:`https://sangavril04.github.io/portofolio/`
+Halaman mirror: <https://sangavril04.github.io/portofolio/>
 
 ## Profil Singkat
 
